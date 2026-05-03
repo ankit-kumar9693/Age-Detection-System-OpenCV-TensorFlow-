@@ -1,0 +1,1 @@
+.\age_detection_env\Scripts\python.exe deepface_webapp.py
